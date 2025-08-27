@@ -1,0 +1,11 @@
+<svg width="400" height="400" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="400" fill="white"/>
+  <defs>
+    <linearGradient id="goldGrad">
+      <stop offset="0%" style="stop-color:#FFD700"/>
+      <stop offset="100%" style="stop-color:#B8860B"/>
+    </linearGradient>
+  </defs>
+  <circle cx="200" cy="200" r="80" fill="url(#goldGrad)" stroke="#8B4513" stroke-width="3"/>
+  <text x="200" y="330" text-anchor="middle" font-size="16" fill="#8B4513">Greek Gold Necklace</text>
+</svg>
