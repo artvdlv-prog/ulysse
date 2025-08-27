@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ULYSSE - Handmade Jewelry Inspired by Ancient Greece</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <img src="./logo.jpg" alt="ULYSSE" class="logo-image" onerror="console.log('Logo error in header'); this.style.display='none'; this.nextElementSibling.style.display='block';">
+                <div class="logo-fallback" style="display: none;">
+                    <h1 style="font-family: 'Playfair Display', serif; font-size: 2rem; font-weight: 700; color: var(--text-dark); letter-spacing: 2px; margin: 0;">ULYSSE</h1>
+                </div>
+            </div>
+            <nav class="navigation">
+                <ul>
+                    <li><a href="#catalog" data-en="Catalog" data-ru="Каталог" data-el="Κατάλογος">Catalog</a></li>
+                    <li><a href="#collections" data-en="Collections" data-ru="Коллекции" data-el="Συλλογές">Collections</a></li>
+                    <li><a href="#about" data-en="About" data-ru="О нас" data-el="Σχετικά">About</a></li>
+                    <li><a href="#contacts" data-en="Contacts" data-ru="Контакты" data-el="Επαφή">Contacts</a></li>
+                </ul>
+            </nav>
+            
+            <div class="language-selector">
+                <button onclick="changeLanguage('en')" class="lang-btn active" data-lang="en">EN</button>
+                <button onclick="changeLanguage('ru')" class="lang-btn" data-lang="ru">RU</button>
+                <button onclick="changeLanguage('el')" class="lang-btn" data-lang="el">ΕΛ</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Banner -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-image">
+                    <div class="brand-frame">
+                        <img src="./images/hero-banner.svg" alt="ULYSSE Greek Handmade Jewelry Collection - Necklaces, Earrings, Bracelets and Rings" />
+                    </div>
+                </div>
+                <div class="hero-text">
+                    <h2 data-en="Handmade Jewelry inspired by Ancient Greece" 
+                        data-ru="Ювелирные изделия ручной работы в стиле Древней Греции" 
+                        data-el="Χειροποίητα κοσμήματα εμπνευσμένα από την αρχαία Ελλάδα">
+                        Handmade Jewelry inspired by Ancient Greece
+                    </h2>
+                    <button class="cta-button" 
+                           data-en="Discover Collection" 
+                           data-ru="Открыть Коллекцию" 
+                           data-el="Ανακαλύψτε τη Συλλογή">
+                           Discover Collection
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Catalog Section -->
+    <section id="catalog" class="catalog">
+        <div class="container">
+            <h2 class="section-title" data-en="Our Catalog" data-ru="Наш Каталог" data-el="Ο Κατάλογός μας">Our Catalog</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="brand-frame">
+                        <img src="./images/golden-necklace.svg" alt="Handmade Greek Golden Necklace with Meander Pattern" />
+                    </div>
+                    <h3 data-en="Golden Harmony" data-ru="Золотая Гармония" data-el="Χρυσή Αρμονία">Golden Harmony</h3>
+                    <p>€180</p>
+                </div>
+                <div class="product-card">
+                    <div class="brand-frame">
+                        <img src="./images/pearl-earrings.svg" alt="Elegant Greek Pearl Earrings with Gold Setting" />
+                    </div>
+                    <h3 data-en="Pearl Wisdom" data-ru="Жемчужная Мудрость" data-el="Σοφία Μαργαριταριού">Pearl Wisdom</h3>
+                    <p>€125</p>
+                </div>
+                <div class="product-card">
+                    <div class="brand-frame">
+                        <img src="./images/silver-bracelet.svg" alt="Greek Silver Bracelet with Wave Pattern" />
+                    </div>
+                    <h3 data-en="Ocean Flow" data-ru="Морской Поток" data-el="Ωκεάνια Ροή">Ocean Flow</h3>
+                    <p>€95</p>
+                </div>
+                <div class="product-card">
+                    <div class="brand-frame">
+                        <img src="./images/eternal-ring.svg" alt="Greek Eternal Ring with Blue Sapphire" />
+                    </div>
+                    <h3 data-en="Eternal Circle" data-ru="Вечный Круг" data-el="Αιώνιος Κύκλος">Eternal Circle</h3>
+                    <p>€210</p>
+                </div>
+                <div class="product-card">
+                    <div class="brand-frame">
+                        <img src="./images/delicate-chain.svg" alt="Delicate Greek Gold Chain with Omega Charm" />
+                    </div>
+                    <h3 data-en="Delicate Grace" data-ru="Изящная Грация" data-el="Απαλή Χάρη">Delicate Grace</h3>
+                    <p>€85</p>
+                </div>
+                <div class="product-card">
+                    <div class="brand-frame">
+                        <img src="./images/ancient-pendant.svg" alt="Ancient Greek Pendant with Athena's Owl" />
+                    </div>
+                    <h3 data-en="Ancient Charm" data-ru="Древний Шарм" data-el="Αρχαία Γοητεία">Ancient Charm</h3>
+                    <p>€150</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Collections Section -->
+    <section id="collections" class="collections">
+        <div class="container">
+            <h2 class="section-title" data-en="Divine Collections" data-ru="Божественные Коллекции" data-el="Θεϊκές Συλλογές">Divine Collections</h2>
+            
+            <div class="collection-section">
+                <div class="collection-content">
+                    <div class="collection-image">
+                        <div class="brand-frame">
+                            <img src="./images/aphrodite-collection.svg" alt="Aphrodite Collection - Elegant Necklaces of Divine Beauty" />
+                        </div>
+                    </div>
+                    <div class="collection-text">
+                        <h3 data-en="Aphrodite" data-ru="Афродита" data-el="Αφροδίτη">Aphrodite</h3>
+                        <p class="collection-subtitle" data-en="Necklaces of Divine Beauty" data-ru="Колье Божественной Красоты" data-el="Κολιέ Θεϊκής Ομορφιάς">Necklaces of Divine Beauty</p>
+                        <p data-en="Inspired by the goddess of love and beauty, our Aphrodite collection features elegant necklaces that capture the essence of feminine grace. Each piece is crafted to enhance your natural radiance, just as Aphrodite emerged from the sea foam in all her splendor." data-ru="Вдохновленная богиней любви и красоты, наша коллекция Афродита включает изящные колье, которые передают суть женской грации. Каждое изделие создано, чтобы подчеркнуть вашу природную красоту, подобно тому, как Афродита появилась из морской пены во всем своем великолепии." data-el="Εμπνευσμένη από τη θεά της αγάπης και της ομορφιάς, η συλλογή Αφροδίτη μας περιλαμβάνει κομψά κολιέ που αιχμαλωτίζουν την ουσία της γυναικείας χάρης. Κάθε κομμάτι δημιουργείται για να ενισχύσει τη φυσική σας λάμψη, όπως ακριβώς η Αφροδίτη αναδύθηκε από τον αφρό της θάλασσας σε όλη της τη μεγαλοπρέπεια.">Inspired by the goddess of love and beauty, our Aphrodite collection features elegant necklaces that capture the essence of feminine grace. Each piece is crafted to enhance your natural radiance, just as Aphrodite emerged from the sea foam in all her splendor.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="collection-section reverse">
+                <div class="collection-content">
+                    <div class="collection-image">
+                        <div class="brand-frame">
+                            <img src="./images/athena-collection.svg" alt="Athena Collection - Wise Owl Earrings with Silver and Gold" />
+                        </div>
+                    </div>
+                    <div class="collection-text">
+                        <h3 data-en="Athena" data-ru="Афина" data-el="Αθηνά">Athena</h3>
+                        <p class="collection-subtitle" data-en="Earrings of Wisdom" data-ru="Серьги Мудрости" data-el="Σκουλαρίκια Σοφίας">Earrings of Wisdom</p>
+                        <p data-en="Named after the goddess of wisdom and warfare, our Athena collection embodies strength and intelligence. These carefully crafted earrings reflect the owl's wisdom and the olive branch's peace, symbols sacred to the patroness of Athens." data-ru="Названная в честь богини мудрости и войны, наша коллекция Афина воплощает силу и интеллект. Эти тщательно созданные серьги отражают мудрость совы и мир оливковой ветви, символы, священные для покровительницы Афин." data-el="Ονομασμένη από τη θεά της σοφίας και του πολέμου, η συλλογή Αθηνά μας ενσωματώνει δύναμη και νοημοσύνη. Αυτά τα προσεκτικά κατασκευασμένα σκουλαρίκια αντικατοπτρίζουν τη σοφία της κουκουβάγιας και την ειρήνη του κλαδιού ελιάς, σύμβολα ιερά στην προστάτιδα των Αθηνών.">Named after the goddess of wisdom and warfare, our Athena collection embodies strength and intelligence. These carefully crafted earrings reflect the owl's wisdom and the olive branch's peace, symbols sacred to the patroness of Athens.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="collection-section">
+                <div class="collection-content">
+                    <div class="collection-image">
+                        <div class="brand-frame">
+                            <img src="./images/poseidon-collection.svg" alt="Poseidon Collection - Ocean Wave Bracelets with Trident Charm" />
+                        </div>
+                    </div>
+                    <div class="collection-text">
+                        <h3 data-en="Poseidon" data-ru="Посейдон" data-el="Ποσειδών">Poseidon</h3>
+                        <p class="collection-subtitle" data-en="Bracelets of the Sea" data-ru="Браслеты Моря" data-el="Βραχιόλια της Θάλασσας">Bracelets of the Sea</p>
+                        <p data-en="Drawing inspiration from the mighty god of the seas, our Poseidon collection flows like ocean waves around your wrist. Each bracelet captures the power and mystery of the deep waters, with designs that ebb and flow like the eternal tides." data-ru="Черпая вдохновение от могущественного бога морей, наша коллекция Посейдон струится как океанские волны вокруг вашего запястья. Каждый браслет передает силу и таинство глубинных вод, с дизайном, который течет и отступает как вечные приливы." data-el="Αντλώντας έμπνευση από τον ισχυρό θεό των θαλασσών, η συλλογή Ποσειδών μας ρέει σαν κύματα του ωκεανού γύρω από τον καρπό σας. Κάθε βραχιόλι αιχμαλωτίζει τη δύναμη και το μυστήριο των βαθιών υδάτων, με σχέδια που παλιρροούν σαν τις αιώνιες παλίρροιες.">Drawing inspiration from the mighty god of the seas, our Poseidon collection flows like ocean waves around your wrist. Each bracelet captures the power and mystery of the deep waters, with designs that ebb and flow like the eternal tides.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="greek-ornament top"></div>
+                <h2 class="section-title" data-en="Our Story" data-ru="Наша История" data-el="Η Ιστορία μας">Our Story</h2>
+                <div class="about-text">
+                    <p data-en="ULYSSE was born from a deep fascination with the timeless beauty of Ancient Greece. Like the legendary hero Odysseus who sailed across the Mediterranean, we journey through the rich heritage of Greek mythology and artistry to create jewelry that transcends time." data-ru="ULYSSE родился из глубокого восхищения вечной красотой Древней Греции. Подобно легендарному герою Одиссею, который плыл по Средиземному морю, мы путешествуем через богатое наследие греческой мифологии и искусства, чтобы создать ювелирные изделия, побеждающие время." data-el="Η ULYSSE γεννήθηκε από μια βαθιά γοητεία με την αλάνθαστη ομορφιά της Αρχαίας Ελλάδας. Όπως ο θρυλικός ήρωας Οδυσσέας που ταξίδεψε σε όλη τη Μεσόγειο, ταξιδεύουμε μέσα από τον πλούσιο κληρονομιά της ελληνικής μυθολογίας και τέχνης για να δημιουργήσουμε κοσμήματα που υπερβαίνουν τον χρόνο.">ULYSSE was born from a deep fascination with the timeless beauty of Ancient Greece. Like the legendary hero Odysseus who sailed across the Mediterranean, we journey through the rich heritage of Greek mythology and artistry to create jewelry that transcends time.</p>
+                    <p data-en="Each piece is meticulously handcrafted in our atelier, where traditional techniques meet contemporary design. We believe that true luxury lies not in mass production, but in the careful attention to detail that only human hands can provide." data-ru="Каждое изделие тщательно создается вручную в нашем ателье, где традиционные техники встречаются с современным дизайном. Мы верим, что настоящая роскошь кроется не в массовом производстве, а в внимательном отношении к деталям, которое могут обеспечить только человеческие руки." data-el="Κάθε κομμάτι είναι προσεκτικά χειροποιημένο στο ατελιέ μας, όπου οι παραδοσιακές τεχνικές συναντούν το σύγχρονο design. Πιστεύουμε ότι η αληθινή πολυτέλεια βρίσκεται όχι στη μαζική παραγωγή, αλλά στην προσεκτική προσοχή στη λεπτομέρεια που μόνο ανθρώπινα χέρια μπορούν να παρέχουν.">Each piece is meticulously handcrafted in our atelier, where traditional techniques meet contemporary design. We believe that true luxury lies not in mass production, but in the careful attention to detail that only human hands can provide.</p>
+                    <p data-en="Our collections draw inspiration from the gods and goddesses of Mount Olympus, the marble columns of the Parthenon, and the eternal wisdom of Greek philosophy. Every creation tells a story, carries a meaning, and celebrates the enduring beauty of handmade craftsmanship." data-ru="Наши коллекции черпают вдохновение у богов и богинь Олимпа, мраморных колонн Парфенона и вечной мудрости греческой философии. Каждое творение рассказывает историю, несет смысл и празднует неиссякаемую красоту ручного мастерства." data-el="Οι συλλογές μας αντλούν έμπνευση από τους θεούς και θεές του Όλυμπου, τις μαρμάρινες κολόνες του Παρθενώνα και την αιώνια σοφία της ελληνικής φιλοσοφίας. Κάθε δημιούργημα λέει μια ιστορία, φέρει ένα νόημα και γιορτάζει την αιώνια ομορφιά της χειροποίητης τέχνης.">Our collections draw inspiration from the gods and goddesses of Mount Olympus, the marble columns of the Parthenon, and the eternal wisdom of Greek philosophy. Every creation tells a story, carries a meaning, and celebrates the enduring beauty of handmade craftsmanship.</p>
+                </div>
+                <div class="greek-ornament bottom"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contacts" class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <nav class="footer-nav">
+                    <ul>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#">Privacy</a></li>
+                        <li><a href="#">Terms</a></li>
+                    </ul>
+                </nav>
+                <div class="footer-logo">
+                    <img src="./logo.jpg" alt="ULYSSE" class="footer-logo-image" onerror="console.log('Logo error in footer'); this.style.display='none'; this.nextElementSibling.style.display='block';">
+                    <div class="footer-logo-fallback" style="display: none;">
+                        <h3 style="font-family: 'Playfair Display', serif; font-size: 1.5rem; color: var(--text-dark); letter-spacing: 1px; text-align: center; margin: 0;">ULYSSE</h3>
+                    </div>
+                </div>
+                <div class="social-links">
+                    <a href="#" class="social-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                            <path d="m2 3 10 11L22 3"></path>
+                        </svg>
+                    </a>
+                    <a href="#" class="social-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                        </svg>
+                    </a>
+                    <a href="#" class="social-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                            <path d="m16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

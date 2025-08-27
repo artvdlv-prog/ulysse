@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(del \"C:\\Users\\art-s\\code\\Ulysse\\logo.png\")",
+      "Bash(copy:*)",
+      "Bash(start \"C:\\Users\\art-s\\code\\Ulysse\\index.html\")",
+      "Bash(start \"C:\\Users\\art-s\\code\\Ulysse\\test-logo.html\")",
+      "Bash(start \"C:\\Users\\art-s\\code\\Ulysse\\logo-test.html\")",
+      "Bash(start \"C:\\Users\\art-s\\code\\Ulysse\\debug-logo.html\")",
+      "WebSearch",
+      "Bash(git init:*)",
+      "Bash(git remote add:*)",
+      "Bash(git add:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

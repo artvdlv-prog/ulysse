@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Logo Test - ULYSSE</title>
+    <style>
+        body { 
+            padding: 50px; 
+            font-family: Arial, sans-serif; 
+            background: #f5f5f5;
+        }
+        .test-container {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            margin: 20px 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .logo-test { 
+            height: 60px; 
+            width: auto; 
+            max-width: 300px;
+            border: 2px solid #ddd; 
+            display: block;
+            margin: 10px 0;
+        }
+        .success { color: #4CAF50; }
+        .error { color: #f44336; }
+        .info { color: #2196F3; }
+    </style>
+</head>
+<body>
+    <h1>🧪 Тест логотипа ULYSSE</h1>
+    
+    <div class="test-container">
+        <h2>Тест 1: Относительный путь</h2>
+        <img src="./logo.jpg" alt="Logo Test 1" class="logo-test" id="logo1">
+        <div id="status1">⏳ Загрузка...</div>
+    </div>
+    
+    <div class="test-container">
+        <h2>Тест 2: Прямой путь</h2>
+        <img src="logo.jpg" alt="Logo Test 2" class="logo-test" id="logo2">
+        <div id="status2">⏳ Загрузка...</div>
+    </div>
+    
+    <div class="test-container">
+        <h2>Тест 3: Абсолютный путь</h2>
+        <img src="C:/Users/art-s/code/Ulysse/logo.jpg" alt="Logo Test 3" class="logo-test" id="logo3">
+        <div id="status3">⏳ Загрузка...</div>
+    </div>
+
+    <script>
+        function setupTest(logoId, statusId) {
+            const img = document.getElementById(logoId);
+            const status = document.getElementById(statusId);
+            
+            img.onload = function() {
+                status.innerHTML = `<span class="success">✅ Успешно загружен!</span><br>Размер: ${this.naturalWidth}x${this.naturalHeight}px`;
+            };
+            
+            img.onerror = function() {
+                status.innerHTML = `<span class="error">❌ Ошибка загрузки</span><br>Путь: ${this.src}`;
+            };
+            
+            setTimeout(() => {
+                if (!img.complete || img.naturalHeight === 0) {
+                    status.innerHTML += `<br><span class="error">⚠️ Не загружен за 3 сек</span>`;
+                }
+            }, 3000);
+        }
+        
+        setupTest('logo1', 'status1');
+        setupTest('logo2', 'status2');
+        setupTest('logo3', 'status3');
+    </script>
+</body>
+</html>

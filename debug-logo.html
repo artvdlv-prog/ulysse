@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Debug Logo</title>
+    <style>
+        body { padding: 50px; font-family: Arial, sans-serif; }
+        .logo-test { 
+            height: 60px; 
+            width: auto; 
+            max-width: 300px;
+            border: 2px solid #F36C21;
+            display: block !important;
+            visibility: visible !important;
+            opacity: 1 !important;
+        }
+        .debug { background: #f0f0f0; padding: 10px; margin: 10px 0; }
+    </style>
+</head>
+<body>
+    <h1>🔍 Debug Logo ULYSSE</h1>
+    
+    <div class="debug">
+        <strong>Путь к файлу:</strong> ./logo.jpg
+    </div>
+    
+    <img src="./logo.jpg" alt="ULYSSE Logo" class="logo-test" id="debugLogo">
+    
+    <div class="debug" id="status">Загрузка...</div>
+    
+    <script>
+        const img = document.getElementById('debugLogo');
+        const status = document.getElementById('status');
+        
+        console.log('Debug: Starting logo test');
+        console.log('Debug: Image src =', img.src);
+        
+        img.onload = function() {
+            console.log('Debug: Logo loaded successfully!');
+            status.innerHTML = '✅ Логотип загружен успешно!<br>Размер: ' + this.naturalWidth + 'x' + this.naturalHeight + 'px';
+            status.style.color = 'green';
+            
+            // Принудительно показать изображение
+            this.style.display = 'block';
+            this.style.visibility = 'visible';
+            this.style.opacity = '1';
+        };
+        
+        img.onerror = function() {
+            console.log('Debug: Logo failed to load!');
+            status.innerHTML = '❌ Ошибка загрузки логотипа!<br>Путь: ' + this.src;
+            status.style.color = 'red';
+        };
+        
+        // Проверка каждую секунду в течение 5 секунд
+        let checkCount = 0;
+        const checkInterval = setInterval(() => {
+            checkCount++;
+            console.log(`Debug: Check ${checkCount} - Image visible:`, img.offsetHeight > 0);
+            console.log(`Debug: Check ${checkCount} - Display style:`, window.getComputedStyle(img).display);
+            console.log(`Debug: Check ${checkCount} - Visibility style:`, window.getComputedStyle(img).visibility);
+            console.log(`Debug: Check ${checkCount} - Opacity style:`, window.getComputedStyle(img).opacity);
+            
+            if (checkCount >= 5) {
+                clearInterval(checkInterval);
+                console.log('Debug: Monitoring complete');
+            }
+        }, 1000);
+    </script>
+</body>
+</html>
